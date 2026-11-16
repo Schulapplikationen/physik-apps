@@ -586,7 +586,7 @@ function lockBox(html){ $('#lock').classList.remove('hidden'); $('#lockBox').inn
 const FSA = !LITE && typeof window.showOpenFilePicker === 'function';
 function showSetup(){
   lockBox(`<h2>Lehrertool</h2><p><b>Hast du schon eine Datendatei oder Sicherung?</b></p>
-    <p class="small muted">${LITE ? 'Z. B. eine Datei <span class="kbd">…_lehrertool-sicherung.lehrertool</span> – dann sind alle Klassen und Noten sofort wieder da.' : 'Z. B. <span class="kbd">lehrertool-daten.lehrertool</span> in OneDrive\\Schulmaterial\\Lehrertool – dann sind alle Klassen und Noten sofort wieder da.'}</p>
+    <p class="small muted">${LITE ? 'Z. B. eine Datei <span class="kbd">…_lehrertool-sicherung.lehrertool</span> – dann sind alle Klassen und Noten sofort wieder da.' : 'Z. B. <span class="kbd">lehrertool-daten.lehrertool</span> in deinem Cloud-Ordner (z. B. OneDrive) – dann sind alle Klassen und Noten sofort wieder da.'}</p>
     ${LITE && /iPad|iPhone|Macintosh/.test(navigator.userAgent) && 'ontouchend' in document && !navigator.standalone ? '<p class="small" style="background:#eef2ff;padding:8px;border-radius:8px">📱 iPad-Tipp: Teilen-Symbol → „Zum Home-Bildschirm“. Dann startet das Tool wie eine App und Safari löscht die Daten nicht.</p>' : ''}
     ${FSA ? '<button class="pri bigbtn" id="bOpenFile">Ja – Datendatei öffnen</button>' : ''}
     <button class="${FSA ? '' : 'pri '}bigbtn" id="bImport">Ja – Sicherung importieren</button>
